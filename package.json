@@ -1,0 +1,15 @@
+{
+  "name": "n8n_vscode_test",
+  "version": "0.0.0",
+  "description": "Minimal scaffold for learning Node.js and GitHub",
+  "private": true,
+  "scripts": {
+    "dev": "node src/cli.js",
+    "test": "jest",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "jest": "^29.0.0"
+  }
+}
